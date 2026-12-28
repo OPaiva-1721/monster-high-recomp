@@ -1,0 +1,24 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Monster High: New Ghoul in School",
+  "system": "PS3",
+  "type": "recomp",
+  "status": "in-progress",
+  "targets": ["Windows"],
+  "toolchain": "ps3recomp",
+  "approach": "Static recompilation (PS3 to x64) with a D3D12 renderer",
+  "original": {
+    "region": "Europe",
+    "revision": "01.00",
+    "serial": "BLES02199"
+  },
+  "maintainers": [
+    {"name": "OPaiva-1721", "link": "https://github.com/OPaiva-1721"}
+  ],
+  "help": [
+    "Testing on other Windows PCs",
+    "Audio and physical controller testing",
+    "Full campaign testing"
+  ],
+  "notes": "Experimental. Early game runs; full campaign not validated. Bring your own game copy and firmware."
+}
